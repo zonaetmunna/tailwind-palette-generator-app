@@ -1,5 +1,5 @@
 {
-	"name": "tailwind-palette-generator-nextjs",
+	"name": "tailwind-palette-generator-app",
 	"version": "0.1.0",
 	"private": true,
 	"scripts": {
