@@ -29,7 +29,9 @@ export function UsageExamplesSection({
 			<div className='space-y-3'>
 				<div>
 					<div className='flex items-center justify-between mb-1'>
-						<p className='text-xs text-muted-foreground font-medium'>{t('usage.tailwindClasses')}</p>
+						<p className='text-xs text-muted-foreground font-medium'>
+							{t('usage.tailwindClasses')}
+						</p>
 						<Button
 							variant='ghost'
 							size='sm'
