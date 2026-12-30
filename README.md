@@ -2,7 +2,7 @@
 
 What it is: a web tool that makes a full Tailwind color scale (50 to 950) from one base color, checks contrast, and exports it.
 
-Live: https://tailwind-palette-generator-nextjs.vercel.app
+Live: https://tailwind-palette-generator-app.vercel.app
 
 ## Purpose
 
